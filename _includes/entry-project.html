@@ -1,0 +1,8 @@
+{% comment %} One project on the Projects page, in the template's archive style. Expects `post`. {% endcomment %}
+<div class="list__item">
+  <article itemscope itemtype="http://schema.org/CreativeWork">
+    <h2 class="archive__item-title" itemprop="headline">{% if post.link %}<a href="{{ post.link }}">{{ post.title }}</a>{% else %}{{ post.title }}{% endif %}</h2>
+    <p class="page__meta">{{ post.org }}{% if post.org and post.period %}, {% endif %}{{ post.period }}</p>
+    <p class="archive__item-excerpt" itemprop="description">{{ post.excerpt | markdownify | remove: "<p>" | remove: "</p>" | strip }}{% if post.stack %}<br />Keywords: {{ post.stack | join: ", " }}{% endif %}</p>
+  </article>
+</div>

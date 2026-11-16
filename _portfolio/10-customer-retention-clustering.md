@@ -1,7 +1,9 @@
 ---
-title: "Customer Retention and Clustering Models (2023 – 2024)"
-excerpt: "Developed BERT fine-tuned models for customer retention prediction and clustering using real-world data in the University of Tokyo Matsuo Laboratory GCI program."
+title: "Customer retention and clustering models"
 collection: portfolio
+area: applied        # research / applied
+org: "GCI program, Matsuo–Iwasawa Laboratory, University of Tokyo"
+period: "2023 – 2024"
+stack: ["BERT", "Fine-tuning", "Clustering"]
+excerpt: "Developed fine-tuned BERT models for customer-retention prediction and clustering on real-world data."
 ---
-
-Developed BERT fine-tuned models for customer retention prediction and clustering using real-world data in the University of Tokyo Matsuo Laboratory GCI program.

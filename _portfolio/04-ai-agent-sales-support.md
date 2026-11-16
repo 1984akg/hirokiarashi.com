@@ -1,7 +1,9 @@
 ---
-title: "AI Agent System for Enterprise Sales Support (2026 – Present)"
-excerpt: "Developing an AI agent system to support enterprise sales activities using LangGraph, FastAPI, and React (TypeScript) at Matsuo Institute, Inc."
+title: "AI agent system for enterprise sales support"
 collection: portfolio
+area: applied        # research / applied
+org: "Matsuo Institute, Inc."
+period: "2026 – present"
+stack: ["LangGraph", "FastAPI", "React / TypeScript"]
+excerpt: "Developing an AI agent system that supports enterprise sales activities, built with LangGraph, FastAPI, and React (TypeScript)."
 ---
-
-Developing an AI agent system to support enterprise sales activities using LangGraph, FastAPI, and React (TypeScript) at Matsuo Institute, Inc.

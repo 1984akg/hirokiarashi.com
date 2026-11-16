@@ -1,7 +1,9 @@
 ---
-title: "Protein-Protein Interaction Exploration (2025)"
-excerpt: "Adapted the AlphaPullDown package for cloud-based workflows using Python at Waseda University Asahi Laboratory."
+title: "Protein–protein interaction exploration"
 collection: portfolio
+area: research        # research / applied
+org: "Asahi Laboratory, Waseda University"
+period: "2025"
+stack: ["AlphaPulldown", "Python", "Cloud workflows"]
+excerpt: "Adapted the AlphaPulldown package for cloud-based workflows in Python during a research clerkship."
 ---
-
-Adapted the AlphaPullDown package for cloud-based workflows using Python at Waseda University Asahi Laboratory.

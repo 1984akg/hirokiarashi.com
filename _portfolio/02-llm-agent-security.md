@@ -1,7 +1,9 @@
 ---
-title: "Security Evaluation of LLM Agents against Indirect Prompt Injection (2026 – Present)"
-excerpt: "Evaluating the robustness of LLM agents against indirect prompt injection attacks using agent security benchmarks such as AgentDojo, including analysis of attack success rates and defense trade-offs, at Matsuo Institute, Inc."
+title: "Security evaluation of LLM agents against indirect prompt injection"
 collection: portfolio
+area: research        # research / applied
+org: "Matsuo Institute, Inc."
+period: "2026 – present"
+stack: ["LLM agents", "Security", "AgentDojo"]
+excerpt: "Evaluating the robustness of LLM agents against indirect prompt injection with agent-security benchmarks such as AgentDojo, including analysis of attack success rates and the trade-offs of different defenses."
 ---
-
-Evaluating the robustness of LLM agents against indirect prompt injection attacks using agent security benchmarks such as AgentDojo, including analysis of attack success rates and defense trade-offs, at Matsuo Institute, Inc.

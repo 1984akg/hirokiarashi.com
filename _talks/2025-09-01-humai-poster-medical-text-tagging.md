@@ -1,11 +1,11 @@
 ---
-title: "An Attempt at Tagging Medical Texts Using Large Language Models: Corpus of National Medical Licensing Examination Questions"
+title: "An Attempt at Tagging Medical Texts Using Large Language Models: The Japanese National Medical Licensing Examination as a Corpus"
 collection: talks
 type: "Poster"
-permalink: /talks/2025-09-01-humai-poster-medical-text-tagging
-venue: "HUMAI Program Poster Session"
-date: 2025-09-01
+venue: "HUMAI Summer Session 2025"
+date: 2025-09-07
 location: "Japan"
+authors: "Hiroki Arashi"
+invited: true
+language: "Japanese"
 ---
-
-**Arashi H.** (2025, September). Poster presentation at the HUMAI Program Poster Session.

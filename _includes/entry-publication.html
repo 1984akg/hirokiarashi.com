@@ -1,0 +1,11 @@
+{% comment %} One publication on the Research page, in the template's archive style. Expects `post`. {% endcomment %}
+<div class="list__item">
+  <article itemscope itemtype="http://schema.org/CreativeWork">
+    <h2 class="archive__item-title" itemprop="headline">{% if post.paperurl %}<a href="{{ post.paperurl }}">{{ post.title }}</a>{% else %}{{ post.title }}{% endif %}</h2>
+    <p><i>{{ post.venue }}</i>{% if post.details %}, {{ post.details }}{% endif %}</p>
+    <p class="archive__item-excerpt" itemprop="description">{% include entry-authors.html authors=post.authors %}{% if post.note %}<br />{{ post.note }}{% endif %}{% if post.language %}<br />In {{ post.language }}{% endif %}{% if post.award %}<br /><strong>{{ post.award }}</strong>{% endif %}</p>
+    {% if post.paperurl or post.slidesurl or post.bibtexurl %}
+      <p>{% if post.paperurl %}<a href="{{ post.paperurl }}">Download Paper</a>{% endif %}{% if post.paperurl and post.slidesurl %} | {% endif %}{% if post.slidesurl %}<a href="{{ post.slidesurl }}">Download Slides</a>{% endif %}{% if post.bibtexurl %} | <a href="{{ post.bibtexurl }}">Download Bibtex</a>{% endif %}</p>
+    {% endif %}
+  </article>
+</div>

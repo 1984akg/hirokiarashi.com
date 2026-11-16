@@ -12,29 +12,23 @@ redirect_from:
 
 {% include base_path %}
 
-<!-- Publications, grouped by category -->
-{% if site.publication_category %}
-  {% for category in site.publication_category %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
+<p>I work on large language models for mental health care: tools that help clinicians train, methods for structuring psychiatric records, and benchmarks for the safety of AI systems.</p>
 
-<!-- Talks and presentations -->
+<!-- Publications, grouped by category (see publication_category in _config.yml) -->
+{% for category in site.publication_category %}
+  {% assign pubs = site.publications | where: "category", category[0] | sort: "date" | reverse %}
+  {% if pubs.size > 0 %}
+    <h2>{{ category[1].title }}</h2><hr />
+    {% for post in pubs %}
+      {% include entry-publication.html %}
+    {% endfor %}
+  {% endif %}
+{% endfor %}
+
+<!-- Talks and presentations, newest first -->
 <h2>Talks and Presentations</h2><hr />
-{% for post in site.talks reversed %}
-  {% include archive-single-talk.html %}
+<p class="archive__item-excerpt">Titles of presentations given in Japanese are shown in English translation.</p>
+{% assign talks = site.talks | sort: "date" | reverse %}
+{% for post in talks %}
+  {% include entry-talk.html %}
 {% endfor %}

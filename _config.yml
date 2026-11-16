@@ -12,7 +12,8 @@ site_theme               : "default" # The available themes options are "default
 title                    : "Hiroki Arashi"
 title_separator          : "-"
 name                     : &name "Hiroki Arashi"
-description              : &description "Hiroki Arashi — medical student and data scientist working at the intersection of psychiatry, AI, and the humanities."
+tagline                  : "Medicine, natural language processing, and the humanities"
+description              : &description "Hiroki Arashi is a medical student at Nara Medical University (Japan) working on large language models for mental health care, clinical NLP, and AI safety."
 url                      : https://1984akg.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                      # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "/hirokiarashi.com" # the subpath of your site, e.g. "/blog"
@@ -23,14 +24,15 @@ repository               : "1984akg/hirokiarashi.com"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "IMG_4775.jpg"
+  avatar           : "profile.jpg"   # 640px square, resized from IMG_4775.jpg
   name             : "Hiroki Arashi"
   pronouns         : # example: "she/her"
-  bio              : "Medical Student & Data Scientist"
+  bio              : "Medical Student, Nara Medical University"
   location         : "Japan"
   employer         : # Organization shown in the sidebar
   uri              : # URL
   email            : "hiroki.arashi@weblab.t.u-tokyo.ac.jp"
+  researchmap      : "https://researchmap.jp/arashi-h?lang=en"
 
   # Academic websites
   academia         : # URL
@@ -84,12 +86,16 @@ author:
 
 # Publication Category - The following the list of publication categories and their headings
 publication_category:
+  manuscripts:
+    title: 'Journal articles'
+  conferences:
+    title: 'Conference papers'
+  abstracts:
+    title: 'Peer-reviewed conference abstracts'
+  invited:
+    title: 'Invited articles'
   books:
     title: 'Books'
-  manuscripts:
-    title: 'Journal Articles'
-  conferences:
-    title: 'Conference Papers'
   theses:
     title: 'Theses'
 
@@ -145,7 +151,7 @@ facebook:
   username               :
   app_id                 :
   publisher              :
-og_image                 :  # Social media default site image
+og_image                 : "profile.jpg"  # Social media default site image
 og_description           :  # Social media default site image description
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
@@ -153,6 +159,11 @@ social:
   type                   : # Person or Organization (defaults to Person)
   name                   : # If the user or organization name differs from the site's name
   links: # An array of links to social media profiles
+    - "https://researchmap.jp/arashi-h"
+    - "https://github.com/1984akg"
+    - "https://www.linkedin.com/in/%E5%A4%A7%E6%A8%B9-%E5%B5%90-706193218"
+    - "https://x.com/comment_ca_va_"
+    - "https://www.kaggle.com/hirokiarashi"
 
 
 # Analytics
@@ -192,8 +203,18 @@ exclude:
   - package.json*
   - Rakefile
   - README
+  - README.md
   - tmp
   - vendor
+  # Template tooling and source files that should not be published
+  - docker-compose.yaml
+  - markdown_generator
+  - scripts
+  - talkmap.ipynb
+  - talkmap.py
+  - talkmap_out.ipynb
+  - images/IMG_4775.jpg   # full-size original of the profile photo
+  - images/themes         # theme preview images from the template
 keep_files:
   - .git
   - .svn
@@ -226,15 +247,14 @@ collections:
   teaching:
     output: true
     permalink: /:collection/:path/
+  # Publications, projects and talks are shown as lists on the Research,
+  # Projects and CV pages; no separate page is generated for each item.
   publications:
-    output: true
-    permalink: /:collection/:path/
+    output: false
   portfolio:
-    output: true
-    permalink: /:collection/:path/
+    output: false
   talks:
-    output: true
-    permalink: /:collection/:path/
+    output: false
 
 
 # These settings control how pages and collections are included in the site

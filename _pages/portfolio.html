@@ -10,8 +10,18 @@ redirect_from:
 
 {% include base_path %}
 
+{% assign research = site.portfolio | where: "area", "research" %}
+{% if research.size > 0 %}
+  <h2>Research</h2><hr />
+  {% for post in research %}
+    {% include entry-project.html %}
+  {% endfor %}
+{% endif %}
 
-{% for post in site.portfolio %}
-  {% include archive-single.html %}
-{% endfor %}
-
+{% assign applied = site.portfolio | where: "area", "applied" %}
+{% if applied.size > 0 %}
+  <h2>Applied AI and Education</h2><hr />
+  {% for post in applied %}
+    {% include entry-project.html %}
+  {% endfor %}
+{% endif %}

@@ -1,11 +1,11 @@
 ---
-title: "An explainable LLM-based motivational interviewing training system for Japanese clinical education"
+title: "An LLM-based motivational interviewing training system for Japanese clinical education"
 collection: talks
 type: "Conference presentation"
-permalink: /talks/2026-11-11-eph2026-motivational-interviewing
-venue: "The 19th European Public Health Conference (EPH 2026)"
+venue: "19th European Public Health Conference (EPH 2026)"
 date: 2026-11-11
 location: "Bilbao, Spain"
+authors: "Hiroki Arashi, Kazuki Okumura, Masakazu Yasuda, Norio Otsuka, Takashi Okada"
+link: "https://academic.oup.com/eurpub/article/36/Supplement_5/ckag169.1220/8996518"
+note: "Abstract published in the European Journal of Public Health 36 (Supplement 5)."
 ---
-
-**Arashi H.**, Okumura K., Yasuda M., Otsuka N., Okada T. (2026, November). Presentation at the 19th European Public Health Conference (EPH 2026), Bilbao, Spain.

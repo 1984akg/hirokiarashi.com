@@ -1,0 +1,21 @@
+# News items shown on the home page (newest first).
+# Add a new item at the top:  - date: "Mon YYYY"  /  text: "..." (Markdown links are allowed).
+# The home page shows the first 6 items.
+
+- date: "Nov 2026"
+  text: "Presented our LLM-based motivational interviewing training system at the 19th European Public Health Conference (EPH 2026) in Bilbao. The [abstract](https://academic.oup.com/eurpub/article/36/Supplement_5/ckag169.1220/8996518) appears in the *European Journal of Public Health*."
+
+- date: "Sep 2026"
+  text: "Our work on LLM-assisted structuring of Japanese psychiatric records was presented at the 26th World Congress of Psychiatry (WCP 2026) in Stockholm."
+
+- date: "Aug 2026"
+  text: "Received the Sponsor Award (Retrieva Award) at YANS 2026 for a benchmark that evaluates how safely LLMs respond to culturally latent mental health risks."
+
+- date: "Jun 2026"
+  text: "Awarded a second research grant from the Nippon Foundation HUMAI Program to evaluate the educational effectiveness of the motivational interviewing training system."
+
+- date: "May 2026"
+  text: "Co-authored a study of autistic individuals' autobiographical narratives and social prescribing, presented at the International Social Prescribing Conference 2026 in Kyoto."
+
+- date: "Apr 2026"
+  text: "Joined the Nara Institute of Science and Technology (NAIST) as a research intern, working on a multilingual safety benchmark for mental health AI."

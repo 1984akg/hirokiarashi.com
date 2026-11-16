@@ -1,0 +1,8 @@
+{% comment %} One talk on the Research page, in the template's archive style. Expects `post`. {% endcomment %}
+<div class="list__item">
+  <article itemscope itemtype="http://schema.org/CreativeWork">
+    <h2 class="archive__item-title" itemprop="headline">{% if post.link %}<a href="{{ post.link }}">{{ post.title }}</a>{% else %}{{ post.title }}{% endif %}</h2>
+    {% if post.date %}<p class="page__meta"><i class="fa fa-clock" aria-hidden="true"></i> {{ post.date | date: '%B %Y' }}</p>{% endif %}
+    <p class="archive__item-excerpt" itemprop="description">{{ post.type }}{% if post.invited %} (invited){% endif %}, {{ post.venue }}{% if post.location and post.location != "" %}, {{ post.location }}{% endif %}<br />{% include entry-authors.html authors=post.authors %}{% if post.language %}<br />In {{ post.language }}{% endif %}{% if post.award %}<br /><strong>{{ post.award }}</strong>{% endif %}{% if post.note %}<br />{{ post.note }}{% endif %}{% if post.slidesurl %}<br /><a href="{{ post.slidesurl }}">Slides</a>{% endif %}</p>
+  </article>
+</div>

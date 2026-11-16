@@ -1,7 +1,9 @@
 ---
-title: "Automated Quality Assessment System for Business Proposals using VLM (2025 – Present)"
-excerpt: "Developing a system to automatically evaluate the quality of business proposal documents using Vision-Language Models (VLM), as part of the University of Tokyo Matsuo Laboratory."
+title: "Automated quality assessment of business proposals with vision-language models"
 collection: portfolio
+area: applied        # research / applied
+org: "Matsuo–Iwasawa Laboratory, University of Tokyo"
+period: "2025 – present"
+stack: ["Vision-language models", "Document understanding"]
+excerpt: "Developing a system that automatically evaluates the quality of business proposal documents using vision-language models (VLMs)."
 ---
-
-Developing a system to automatically evaluate the quality of business proposal documents using Vision-Language Models (VLM), as part of the University of Tokyo Matsuo Laboratory.
